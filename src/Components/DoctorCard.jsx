@@ -4,7 +4,7 @@ function DoctorCard(props){
     console.log(props);
     return(
         <>
-        <div style={{border:"2px solid black",width:"300px",margin:"10px",padding:"10px"}}>
+        <div style={{border:"2px solid black",borderRadius:"10px",margin:"10px",padding:"30px"}}>
             <h1>Name: {props.name}</h1>
             <h1>Age: {props.age}</h1>
             <h1>Salary: {props.salary}</h1>
