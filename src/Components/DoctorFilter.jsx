@@ -20,7 +20,7 @@ function FilterDoctorData() {
   let container={
     display:"flex",
     flexWrap:"wrap",
-    justifyContent:"space-around",
+    justifyContent:"flex-start",
   }
   return(
     <>
